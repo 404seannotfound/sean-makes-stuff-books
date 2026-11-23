@@ -279,6 +279,13 @@
         <div class="bookcase" role="list">
           <div class="bookcase__inner">
             <div class="shelf-slot" role="listitem">
+              <button class="book" data-book="divine-dungeon" aria-haspopup="dialog">
+                <span class="book__cover"><img src="covers/divine-dungeon.jpg" alt="The Divine Dungeon, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
+                <span class="book__label">The Divine Dungeon, Walked</span>
+                <span class="book__hint">examine</span>
+              </button>
+            </div>
+            <div class="shelf-slot" role="listitem">
               <button class="book" data-book="cradle-saga" aria-haspopup="dialog">
                 <span class="book__cover"><img src="covers/cradle-saga.jpg" alt="Cradle, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
                 <span class="book__label">Cradle, Walked</span>
@@ -520,6 +527,24 @@
   </main>
 
   <!-- ---------- examine dialogs, one per book ---------- -->
+
+  <div class="examine" id="ex-divine-dungeon" role="dialog" aria-modal="true" aria-label="The Divine Dungeon, Walked">
+    <div class="examine__panelwrap">
+      <div class="examine__panel">
+        <div class="examine__coverwrap"><span class="examine__cover"><img src="covers/divine-dungeon.jpg" alt=""></span></div>
+        <div class="examine__body">
+          <div class="examine__kicker">Series walk &middot; Dakota Krout &middot; 5 novels, 2016–2019 &middot; 2026</div>
+          <h2 class="examine__title book-card__title">The Divine Dungeon, Walked</h2>
+          <div class="made-stamp" data-first="2026-11-22" data-last="2026-11-23">made in 2 days &mdash; Nov 22&ndash;23, 2026<span class="made-stamp__ago"></span></div>
+          <p class="examine__desc">A murdered man wakes up as a gemstone at the bottom of a mountain and grows a dungeon around himself. All five novels summarised in detail, with the cultivation system untangled and every claim checked against the books themselves. Painted throughout.</p>
+          <div class="examine__meta"><span>177 frames</span><span>golden-age pulp gouache</span><span>no screen adaptation, but a full-cast audio dramatization</span></div>
+          <div class="credits"><div class="credits__head">Made with AI</div><dl><div><dt>Words</dt><dd>AI-authored: summaries written by Claude from Dakota Krout&rsquo;s novels, every page checked by a separate AI fact-checker.</dd></div><div><dt>Art</dt><dd>Painted by Grok (AI), 177 frames.</dd></div></dl></div>
+          <a class="examine__read" href="https://divine-dungeon.pages.dev">Walk the dungeon &rarr;</a>
+        </div>
+      </div>
+      <button class="examine__close" aria-label="Put the book back">&times;</button>
+    </div>
+  </div>
 
   <div class="examine" id="ex-cradle-saga" role="dialog" aria-modal="true" aria-label="Cradle, Walked">
     <div class="examine__panelwrap">
