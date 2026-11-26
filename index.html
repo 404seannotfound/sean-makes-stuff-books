@@ -279,6 +279,13 @@
         <div class="bookcase" role="list">
           <div class="bookcase__inner">
             <div class="shelf-slot" role="listitem">
+              <button class="book" data-book="logans-run" aria-haspopup="dialog">
+                <span class="book__cover"><img src="covers/logans-run.jpg" alt="Logan&#x27;s Run, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
+                <span class="book__label">Logan&#x27;s Run, Walked</span>
+                <span class="book__hint">examine</span>
+              </button>
+            </div>
+            <div class="shelf-slot" role="listitem">
               <button class="book" data-book="kings-dark-tidings" aria-haspopup="dialog">
                 <span class="book__cover"><img src="covers/kings-dark-tidings.jpg" alt="King&#x27;s Dark Tidings, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
                 <span class="book__label">King&#x27;s Dark Tidings, Walked</span>
@@ -541,6 +548,24 @@
   </main>
 
   <!-- ---------- examine dialogs, one per book ---------- -->
+
+  <div class="examine" id="ex-logans-run" role="dialog" aria-modal="true" aria-label="Logan&#x27;s Run, Walked">
+    <div class="examine__panelwrap">
+      <div class="examine__panel">
+        <div class="examine__coverwrap"><span class="examine__cover"><img src="covers/logans-run.jpg" alt=""></span></div>
+        <div class="examine__body">
+          <div class="examine__kicker">Series walk &middot; William F. Nolan, with George Clayton Johnson and Paul McComas &middot; 4 novels and a novella, 1967–2026 &middot; 2026</div>
+          <h2 class="examine__title book-card__title">Logan&#x27;s Run, Walked</h2>
+          <div class="made-stamp" data-first="2026-11-25" data-last="2026-11-26">made in 2 days &mdash; Nov 25&ndash;26, 2026<span class="made-stamp__ago"></span></div>
+          <p class="examine__desc">In the novel everyone dies at twenty-one, the crystal is in the right palm, there is no dome, and Sanctuary is real. All four Logan novels summarised in detail and fact-checked against the text, then the film and the television series that changed nearly all of it, set side by side with the books. An unofficial reader&#x27;s companion that spoils everything.</p>
+          <div class="examine__meta"><span>173 paintings</span><span>late-1960s psychedelic gouache</span><span>the 1976 film and the 1977–78 TV series, compared</span></div>
+          <div class="credits"><div class="credits__head">Made with AI</div><dl><div><dt>Words</dt><dd>AI-authored: summaries written by Claude from the Logan novels of William F. Nolan (with George Clayton Johnson and Paul McComas), every page checked by a separate AI fact-checker.</dd></div><div><dt>Art</dt><dd>Painted by Grok (AI).</dd></div></dl></div>
+          <a class="examine__read" href="https://logans-run.pages.dev">Run with Logan &rarr;</a>
+        </div>
+      </div>
+      <button class="examine__close" aria-label="Put the book back">&times;</button>
+    </div>
+  </div>
 
   <div class="examine" id="ex-kings-dark-tidings" role="dialog" aria-modal="true" aria-label="King&#x27;s Dark Tidings, Walked">
     <div class="examine__panelwrap">
