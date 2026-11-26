@@ -279,6 +279,13 @@
         <div class="bookcase" role="list">
           <div class="bookcase__inner">
             <div class="shelf-slot" role="listitem">
+              <button class="book" data-book="dogs-of-war" aria-haspopup="dialog">
+                <span class="book__cover"><img src="covers/dogs-of-war.jpg" alt="Dogs of War, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
+                <span class="book__label">Dogs of War, Walked</span>
+                <span class="book__hint">examine</span>
+              </button>
+            </div>
+            <div class="shelf-slot" role="listitem">
               <button class="book" data-book="divine-dungeon" aria-haspopup="dialog">
                 <span class="book__cover"><img src="covers/divine-dungeon.jpg" alt="The Divine Dungeon, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
                 <span class="book__label">The Divine Dungeon, Walked</span>
@@ -527,6 +534,24 @@
   </main>
 
   <!-- ---------- examine dialogs, one per book ---------- -->
+
+  <div class="examine" id="ex-dogs-of-war" role="dialog" aria-modal="true" aria-label="Dogs of War, Walked">
+    <div class="examine__panelwrap">
+      <div class="examine__panel">
+        <div class="examine__coverwrap"><span class="examine__cover"><img src="covers/dogs-of-war.jpg" alt=""></span></div>
+        <div class="examine__body">
+          <div class="examine__kicker">Series walk &middot; Adrian Tchaikovsky &middot; 3 novels, 2017–2025 &middot; 2026</div>
+          <h2 class="examine__title book-card__title">Dogs of War, Walked</h2>
+          <div class="made-stamp" data-first="2026-11-25" data-last="2026-11-25">made in a day &mdash; Nov 25, 2026<span class="made-stamp__ago"></span></div>
+          <p class="examine__desc">A dog built for war and wired to obey learns to say no, and a bear, a lizard and a swarm of bees go with him. All three novels summarised part by part, from a dirty war in Mexico to a city being built on Mars to an Earth that has fallen, with every claim checked against the books themselves. Painted throughout.</p>
+          <div class="examine__meta"><span>108 frames</span><span>smooth digital painting, one colour key per book</span><span>nothing on screen, so a page on the world of the Bioforms</span></div>
+          <div class="credits"><div class="credits__head">Made with AI</div><dl><div><dt>Words</dt><dd>AI-authored: summaries written by Claude from Adrian Tchaikovsky&rsquo;s novels, every page checked by a separate AI fact-checker.</dd></div><div><dt>Art</dt><dd>Painted by Grok (AI), 108 frames.</dd></div></dl></div>
+          <a class="examine__read" href="https://dogs-of-war-walk.pages.dev">Run with the pack &rarr;</a>
+        </div>
+      </div>
+      <button class="examine__close" aria-label="Put the book back">&times;</button>
+    </div>
+  </div>
 
   <div class="examine" id="ex-divine-dungeon" role="dialog" aria-modal="true" aria-label="The Divine Dungeon, Walked">
     <div class="examine__panelwrap">
