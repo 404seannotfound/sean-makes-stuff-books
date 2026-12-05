@@ -279,6 +279,13 @@
         <div class="bookcase" role="list">
           <div class="bookcase__inner">
             <div class="shelf-slot" role="listitem">
+              <button class="book" data-book="dungeon-crawler-carl" aria-haspopup="dialog">
+                <span class="book__cover"><img src="covers/dungeon-crawler-carl.jpg" alt="Dungeon Crawler Carl, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
+                <span class="book__label">Dungeon Crawler Carl, Walked</span>
+                <span class="book__hint">examine</span>
+              </button>
+            </div>
+            <div class="shelf-slot" role="listitem">
               <button class="book" data-book="logans-run" aria-haspopup="dialog">
                 <span class="book__cover"><img src="covers/logans-run.jpg" alt="Logan&#x27;s Run, Walked &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
                 <span class="book__label">Logan&#x27;s Run, Walked</span>
@@ -548,6 +555,24 @@
   </main>
 
   <!-- ---------- examine dialogs, one per book ---------- -->
+
+  <div class="examine" id="ex-dungeon-crawler-carl" role="dialog" aria-modal="true" aria-label="Dungeon Crawler Carl, Walked">
+    <div class="examine__panelwrap">
+      <div class="examine__panel">
+        <div class="examine__coverwrap"><span class="examine__cover"><img src="covers/dungeon-crawler-carl.jpg" alt=""></span></div>
+        <div class="examine__body">
+          <div class="examine__kicker">Series walk &middot; Matt Dinniman &middot; Eight novels, 2020–2026 &middot; 2026</div>
+          <h2 class="examine__title book-card__title">Dungeon Crawler Carl, Walked</h2>
+          <div class="made-stamp" data-first="2026-12-04" data-last="2026-12-05">made in 2 days &mdash; Dec 4&ndash;5, 2026<span class="made-stamp__ago"></span></div>
+          <p class="examine__desc">A barefoot man and a very particular cat descend through an alien entertainment machine. A detailed, spoiler-filled companion to all eight novels, with changing costumes, an expanding household and a thoroughly hostile audience.</p>
+          <div class="examine__meta"><span>293 illustrations</span><span>Underground comic</span><span>Audio, comics and screen-development notes</span></div>
+          <div class="credits"><div class="credits__head">Made with AI</div><dl><div><dt>Words</dt><dd>AI-assisted original summaries of Matt Dinniman&rsquo;s novels, with independent source and continuity checks.</dd></div><div><dt>Art</dt><dd>293 illustrations generated with OpenAI’s built-in image generator in an underground comic style.</dd></div></dl></div>
+          <a class="examine__read" href="https://dungeon-crawler-carl-4d1.pages.dev">Enter the crawl &rarr;</a>
+        </div>
+      </div>
+      <button class="examine__close" aria-label="Put the book back">&times;</button>
+    </div>
+  </div>
 
   <div class="examine" id="ex-logans-run" role="dialog" aria-modal="true" aria-label="Logan&#x27;s Run, Walked">
     <div class="examine__panelwrap">
