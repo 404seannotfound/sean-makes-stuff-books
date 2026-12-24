@@ -52,6 +52,9 @@ figure.plate img{display:block;width:100%;height:auto;border-radius:4px;border:1
 figure.spot{margin:26px auto;max-width:460px}
 figure.spot img{display:block;width:100%;height:auto;border-radius:6px}
 @media (prefers-color-scheme:light){figure.spot img{mix-blend-mode:multiply}}
+figure.plate img,figure.spot img,.part img,.cover img{cursor:zoom-in}
+#zoom{position:fixed;inset:0;z-index:40;background:rgba(10,12,14,.94);display:flex;align-items:center;justify-content:center;padding:12px;cursor:zoom-out;border:0;width:100%;height:100%;max-width:none;max-height:none}
+#zoom img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;mix-blend-mode:normal}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
 .gallery a{display:block;text-decoration:none;color:var(--ink-soft);font-size:.72rem;line-height:1.25;text-align:center}
 .gallery img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;border:1px solid var(--edge);display:block;margin-bottom:3px}
@@ -97,12 +100,12 @@ body.ra-has-bar main{padding-bottom:180px}
 <main><div class="chapter" style="margin-top:40px"><div class="ch-head"><h2 class="ch-title">About this edition</h2></div>
 <div class="prose">
 <h3>The book</h3>
-<p><em>The Spare Minute</em> is a novel in six parts set in the world that three of our games share: <em>Borrowed Sky</em>, <em>Life in a Bottle</em> and <em>The Uncounted</em>. It is still being written. This edition holds the 38 chapters that have been through review (105,288 words) out of 38 planned, and it grows as chapters are finished.</p>
+<p><em>The Spare Minute</em> is a novel in six parts set in the world that three of our games share: <em>Borrowed Sky</em>, <em>Life in a Bottle</em> and <em>The Uncounted</em>. This edition holds all 38 chapters (105,288 words).</p>
 <h3>Who made what</h3>
 <p><strong>Words:</strong> AI-authored. The chapters were written by an AI writing agent working from Sean Spratt's brief and world notes, chapter by chapter, and each one shown here is marked reviewed in the manuscript. No human wrote the prose.</p>
 <p><strong>Pictures:</strong> AI-generated: the cover, a plate for each part, and a scene plate and a small vignette for each chapter, made alongside the text in an engraved ink-and-colour style.</p>
-
+<h3>Narration</h3><p>The audiobook is a full-cast reading made with ElevenLabs text-to-speech (eleven_v4_turbo): 55 speaking parts played by 49 voices from its voice library, cast from the author's notes on each character. Each world has its own family of accents so a listener can tell where a scene is: American on the Washington coast, English in Low Glass, Scots and Irish in the Orchard, Australian and South African among the Keth. Jo reads her own ten chapters; a single narrator reads the rest. The chapters are read word for word. The word-by-word highlighting uses the timing data that comes back with the audio, and every chapter was checked by a second speech model listening to the finished file.</p>
 <h3>Made by</h3>
 <p>Sean Spratt, with AI. The reading page, the narration and the read-along were produced with Claude (Anthropic) using the Scriptorium pipeline.</p>
 </div></div>
-<p class="notice" style="text-align:center"><a href="novel.html">Return to the book →</a></p><footer class="notice"><p><strong>The Spare Minute</strong> is a novel in progress from the world of <em>Borrowed Sky</em>, <em>Life in a Bottle</em> and <em>The Uncounted</em>. The words, the pictures and the voices were all made with AI; <a href="about-this-edition.html">About this edition</a> says who made what.</p><p>&copy; 2026 Sean Spratt · <a href="https://sean-makes-stuff.com">Sean Makes Stuff</a></p></footer></main></body></html>
+<p class="notice" style="text-align:center"><a href="novel.html">Return to the book →</a></p><footer class="notice"><p><strong>The Spare Minute</strong> is a novel from the world of <em>Borrowed Sky</em>, <em>Life in a Bottle</em> and <em>The Uncounted</em>. The words, the pictures and the voices were all made with AI; <a href="about-this-edition.html">About this edition</a> says who made what.</p><p>&copy; 2026 Sean Spratt · <a href="https://sean-makes-stuff.com">Sean Makes Stuff</a></p></footer></main></body></html>
