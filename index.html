@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Books — Sean Makes Stuff</title>
-  <meta name="description" content="The Sean Makes Stuff bookshelf: AI-authored illustrated novels, series walks, comics, picture books and field guides, each labeled with what AI made.">
+  <meta name="description" content="The Sean Makes Stuff bookshelf: AI-authored illustrated novels, world-building, series walks, comics, picture books and field guides, each labeled with what AI made.">
   <link rel="stylesheet" href="css/style.css">
   <style>
     body { background: #f6efdf; }
@@ -223,6 +223,7 @@
         </div>
         <nav class="case-links" aria-label="Jump to a shelf">
           <a href="#novels">Novels &amp; read-alongs</a>
+          <a href="#world-building">World-building</a>
           <a href="#walks">Series walks</a>
           <a href="#comics">Comics</a>
           <a href="#picture-books">Picture books &amp; fables</a>
@@ -259,6 +260,28 @@
               <button class="book" data-book="empty-jar" aria-haspopup="dialog">
                 <span class="book__cover"><img src="fortune-cookie/storyboard/cover.jpg" alt="The Empty Jar &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
                 <span class="book__label">The Empty Jar</span>
+                <span class="book__hint">examine</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case" id="world-building" aria-labelledby="world-building-h">
+      <div class="container">
+        <header class="case__head">
+          <div>
+            <h2 class="case__title" id="world-building-h">World-building <span style="font-size:.6em;letter-spacing:.14em;text-transform:uppercase;color:#8a6a3c;vertical-align:.25em;margin-left:.35em">Kradel</span></h2>
+            <p class="case__blurb">Novels that build out a whole world: the people, places and history behind the games.</p>
+          </div>
+        </header>
+        <div class="bookcase" role="list">
+          <div class="bookcase__inner">
+            <div class="shelf-slot" role="listitem">
+              <button class="book" data-book="spare-minute" aria-haspopup="dialog">
+                <span class="book__cover"><img src="the-spare-minute/storyboard/cover.jpg" alt="The Spare Minute &mdash; cover" loading="lazy"><span class="book__ai">AI-authored</span></span>
+                <span class="book__label">The Spare Minute</span>
                 <span class="book__hint">examine</span>
               </button>
             </div>
@@ -972,6 +995,24 @@
           <div class="examine__meta"><span>~257 frames</span><span>painted like a 1980s adventure module</span><span>no screen adaptations</span></div>
           <div class="credits"><div class="credits__head">Made with AI</div><dl><div><dt>Words</dt><dd>AI-authored: summaries written by Claude from D. Rus&rsquo;s novels, every page checked by a separate AI fact-checker.</dd></div><div><dt>Art</dt><dd>Painted by Grok (AI), about 257 frames.</dd></div></dl></div>
           <a class="examine__read" href="https://play-to-live.pages.dev">Step into AlterWorld &rarr;</a>
+        </div>
+      </div>
+      <button class="examine__close" aria-label="Put the book back">&times;</button>
+    </div>
+  </div>
+
+  <div class="examine" id="ex-spare-minute" role="dialog" aria-modal="true" aria-label="The Spare Minute">
+    <div class="examine__panelwrap">
+      <div class="examine__panel">
+        <div class="examine__coverwrap"><span class="examine__cover"><img src="the-spare-minute/storyboard/cover.jpg" alt=""></span></div>
+        <div class="examine__body">
+          <div class="examine__kicker">Illustrated novel in six parts · the world of Borrowed Sky, Life in a Bottle and The Uncounted · 2026</div>
+          <h2 class="examine__title book-card__title">The Spare Minute</h2>
+          <div class="made-stamp" data-first="2026-12-23" data-last="2026-12-23">shelved Dec 23, 2026<span class="made-stamp__ago"></span></div>
+          <p class="examine__desc">A girl wakes in a flooded garden with three pears in a sock. A lift driver holds an empty floor for a passenger who may never come. On the Washington coast a ferry mechanic digs a ruined tender out of the tide, thirteen years after she let her little sister go. One world at three scales &mdash; a winter garden, a city inside a glass bottle, a shipyard &mdash; and the people our three games only let you glimpse.</p>
+          <div class="examine__meta"><span><a href="the-spare-minute/novel.html#contents" style="color:inherit">38 chapters</a></span><span><a href="the-spare-minute/novel.html#pictures" style="color:inherit">84 pictures</a></span><span>narration in the works</span></div>
+          <div class="credits"><div class="credits__head">Made with AI</div><dl><div><dt>Words</dt><dd>AI-authored: written by an AI writing agent from Sean&rsquo;s brief and world notes, chapter by chapter.</dd></div><div><dt>Art</dt><dd>AI image models: a cover, six part plates, and a scene plate and a vignette for each chapter.</dd></div><div><dt>Voices</dt><dd>Not narrated yet. A multi-voice read-along is being cast.</dd></div></dl></div>
+          <a class="examine__read" href="the-spare-minute/novel.html">Open the book &rarr;</a>
         </div>
       </div>
       <button class="examine__close" aria-label="Put the book back">&times;</button>
